@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# data and outputs stay out of the repository
+data/*
+!data/.gitkeep
+!data/README.md
+outputs/
+out/
+results_by_nc/
+*.nc
+*.zip
+*.tif
+*.tiff
+*.h5
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
